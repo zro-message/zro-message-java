@@ -11,32 +11,21 @@ Official **zero-dependency**, production-grade Java 17+ SDK for [**zromessage**]
 
 ## Installation
 
-### Maven (via JitPack or Maven Central)
+### Maven (Maven Central)
 
 ```xml
-<repositories>
-    <repository>
-        <id>jitpack.io</id>
-        <url>https://jitpack.io</url>
-    </repository>
-</repositories>
-
 <dependency>
-    <groupId>com.github.zro-message</groupId>
+    <groupId>io.github.zro-message</groupId>
     <artifactId>zro-message-java</artifactId>
-    <version>v0.1.0</version>
+    <version>0.1.0</version>
 </dependency>
 ```
 
 ### Gradle (Kotlin DSL)
 
 ```kotlin
-repositories {
-    maven("https://jitpack.io")
-}
-
 dependencies {
-    implementation("com.github.zro-message:zro-message-java:v0.1.0")
+    implementation("io.github.zro-message:zro-message-java:0.1.0")
 }
 ```
 
